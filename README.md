@@ -9,7 +9,7 @@ SMS fraud (smishing) detector. Check a suspicious message before you click.
 - Highlights warning words and links
 
 ## Pipeline
-TF-IDF (with custom text cleaning) and a classifier in one scikit-learn `Pipeline`. `GridSearchCV` with grouped, stratified cross-validation tunes four models. The best is chosen by CV F1 on the training split, then checked on a held-out 25% test split. Results and best parameters are in `models/metrics.json`.
+TF-IDF (with custom text cleaning) and a classifier in one scikit-learn `Pipeline`. `GridSearchCV` with grouped, stratified cross-validation tunes four models. The best is chosen by CV F1 on the training split, then checked on a held-out 25% test split.Results and best parameters are in `models/metrics.json`.
 
 ## Data and limitations
 SMS Phishing Dataset (Mishra & Soni), https://data.mendeley.com/datasets/f45bkkt8pr . Ham = 0, smishing = 1, spam is excluded.
