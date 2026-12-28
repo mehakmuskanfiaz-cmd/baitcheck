@@ -1,0 +1,191 @@
+{
+ "best": "Logistic Regression",
+ "sources": [
+  "sms.csv"
+ ],
+ "eda": {
+  "messages": 5271,
+  "legitimate": 4825,
+  "fraudulent": 446,
+  "mean_length": {
+   "0": 70.7,
+   "1": 141.0
+  },
+  "train": 3953,
+  "test": 1318
+ },
+ "results": {
+  "Logistic Regression": {
+   "best_params": {
+    "clf__C": 20,
+    "tfidf__ngram_range": [
+     1,
+     1
+    ]
+   },
+   "cv": {
+    "accuracy": 0.9972173033139388,
+    "precision": 0.9736070381231672,
+    "recall": 0.9940119760479041,
+    "f1": 0.9837037037037037,
+    "false_positive_rate": 0.0024868748273003593,
+    "confusion_matrix": [
+     [
+      3610,
+      9
+     ],
+     [
+      2,
+      332
+     ]
+    ]
+   },
+   "test": {
+    "accuracy": 0.9977238239757208,
+    "precision": 0.990990990990991,
+    "recall": 0.9821428571428571,
+    "f1": 0.9865470852017937,
+    "false_positive_rate": 0.0008291873963515755,
+    "confusion_matrix": [
+     [
+      1205,
+      1
+     ],
+     [
+      2,
+      110
+     ]
+    ]
+   }
+  },
+  "Multinomial Naive Bayes": {
+   "best_params": {
+    "clf__alpha": 0.05,
+    "tfidf__ngram_range": [
+     1,
+     2
+    ]
+   },
+   "cv": {
+    "accuracy": 0.9944346066278775,
+    "precision": 0.975609756097561,
+    "recall": 0.9580838323353293,
+    "f1": 0.9667673716012085,
+    "false_positive_rate": 0.0022105554020447637,
+    "confusion_matrix": [
+     [
+      3611,
+      8
+     ],
+     [
+      14,
+      320
+     ]
+    ]
+   },
+   "test": {
+    "accuracy": 0.9939301972685888,
+    "precision": 1.0,
+    "recall": 0.9285714285714286,
+    "f1": 0.9629629629629629,
+    "false_positive_rate": 0.0,
+    "confusion_matrix": [
+     [
+      1206,
+      0
+     ],
+     [
+      8,
+      104
+     ]
+    ]
+   }
+  },
+  "Random Forest": {
+   "best_params": {
+    "clf__min_samples_leaf": 3,
+    "tfidf__ngram_range": [
+     1,
+     1
+    ]
+   },
+   "cv": {
+    "accuracy": 0.9967113584619276,
+    "precision": 0.9652173913043478,
+    "recall": 0.9970059880239521,
+    "f1": 0.9808541973490427,
+    "false_positive_rate": 0.0033158331030671458,
+    "confusion_matrix": [
+     [
+      3607,
+      12
+     ],
+     [
+      1,
+      333
+     ]
+    ]
+   },
+   "test": {
+    "accuracy": 0.9939301972685888,
+    "precision": 0.9642857142857143,
+    "recall": 0.9642857142857143,
+    "f1": 0.9642857142857143,
+    "false_positive_rate": 0.003316749585406302,
+    "confusion_matrix": [
+     [
+      1202,
+      4
+     ],
+     [
+      4,
+      108
+     ]
+    ]
+   }
+  },
+  "Linear SVM": {
+   "best_params": {
+    "clf__estimator__C": 1,
+    "tfidf__ngram_range": [
+     1,
+     1
+    ]
+   },
+   "cv": {
+    "accuracy": 0.9972173033139388,
+    "precision": 0.9792284866468842,
+    "recall": 0.9880239520958084,
+    "f1": 0.9836065573770492,
+    "false_positive_rate": 0.0019342359767891683,
+    "confusion_matrix": [
+     [
+      3612,
+      7
+     ],
+     [
+      4,
+      330
+     ]
+    ]
+   },
+   "test": {
+    "accuracy": 0.9977238239757208,
+    "precision": 1.0,
+    "recall": 0.9732142857142857,
+    "f1": 0.9864253393665159,
+    "false_positive_rate": 0.0,
+    "confusion_matrix": [
+     [
+      1206,
+      0
+     ],
+     [
+      3,
+      109
+     ]
+    ]
+   }
+  }
+ }
+}
